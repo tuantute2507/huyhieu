@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|c:\\users\\rimur\\source\\repos\\quanlybanhang\\quanlybanhang\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|c:\\users\\rimur\\source\\repos\\quanlybanhang\\quanlybanhang\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\quanlybanhang\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\quanlybanhang\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\quanlybanhang\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\quanlybanhang\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\quanlybanhang\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C097E894-8025-47EC-82F6-E0AB277D38B6}|QuanLyBanHang\\QuanLyBanHang.vbproj|solutionrelative:quanlybanhang\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Module1.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Module1.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Module1.vb",
+              "RelativeToolTip": "QuanLyBanHang\\Module1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-26T03:38:43.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form6.vb",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form6.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form6.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form6.vb",
+              "RelativeToolTip": "QuanLyBanHang\\Form6.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-26T03:08:01.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form3.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form3.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form3.vb",
+              "RelativeToolTip": "QuanLyBanHang\\Form3.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-26T02:42:59.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form5.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form5.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form5.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form5.vb [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Form5.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T10:22:32.166Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form4.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form4.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form4.vb [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T14:15:35.04Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form5.vb",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form5.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form5.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form5.vb",
+              "RelativeToolTip": "QuanLyBanHang\\Form5.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T13:27:29.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form4.vb",
+              "DocumentMoniker": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form4.vb",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Form4.vb",
+              "ToolTip": "C:\\Users\\rimur\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Form4.vb",
+              "RelativeToolTip": "QuanLyBanHang\\Form4.vb",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwBgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T14:23:56.91Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
